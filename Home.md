@@ -1,11 +1,16 @@
 Welcome to Live Build Debian Wiki!
 
 ```sh
-user@workstation:~/$ git clone https://github.com/tajtli/live-build-debian.git
+user@workstation:~$ lb -v
+5.0~a11-1
 ```
 
 ```sh
-user@workstation:~/$ cd live-build-debian
+user@workstation:~$ git clone https://github.com/tajtli/live-build-debian.git
+```
+
+```sh
+user@workstation:~$ cd live-build-debian
 ```
 
 ```sh
